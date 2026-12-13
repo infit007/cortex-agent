@@ -1,0 +1,12 @@
+# Secrets — never commit your real API key
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+
+# Ignore generated text files, but keep the requirements list
+*.txt
+!requirements.txt
